@@ -1,5 +1,9 @@
 # Induced Supply: A Model of Highway Network Expansion at the Microscopic Level
 
+## Contribution
+
+This paper examines highway expansion as an endogenous response to traffic, network structure, population, project cost, and public budgets at the individual-link level. Using two decades of Twin Cities network history, it provides a microscopic model of induced supply that complements induced-demand analysis and helps explain where capacity is added.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2003-06`
