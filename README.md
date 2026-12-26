@@ -9,8 +9,8 @@ This paper examines highway expansion as an endogenous response to traffic, netw
 - Row ID: `paper-2003-06`
 - Authors: David M. Levinson; Ramachandra Karamalaputi
 - Venue: Journal of Transport Economics and Policy 37(3):297-318 (2003)
-- DOI/URL: none found in inspected publication copy
-- Citation: Levinson, David M., and Ramachandra Karamalaputi. (2003). Induced Supply: A Model of Highway Network Expansion at the Microscopic Level. Journal of Transport Economics and Policy 37(3):297-318.
+- DOI: https://doi.org/10.3828/jtep.2003.37.3.297
+- Citation: Levinson, David M., and Ramachandra Karamalaputi. (2003). Induced Supply: A Model of Highway Network Expansion at the Microscopic Level. Journal of Transport Economics and Policy 37(3):297-318. https://doi.org/10.3828/jtep.2003.37.3.297
 
 ## Archive Status
 
